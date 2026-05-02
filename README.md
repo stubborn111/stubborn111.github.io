@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi！👋 
+I'm Zhenhao Shen, a master majoring in AI at Peking University in China.
 
 <!--
 **stubborn111/stubborn111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
