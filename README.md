@@ -1,5 +1,6 @@
 ## Hi！👋 
 I'm Zhenhao Shen, a master majoring in AI at Peking University in China.
+If you have any questions, you can contact me by email at zhshen25@stu.pku.edu.cn.
 
 <!--
 **stubborn111/stubborn111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
