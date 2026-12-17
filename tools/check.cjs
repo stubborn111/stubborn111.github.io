@@ -7,32 +7,46 @@ const url = pathToFileURL(path.resolve(__dirname, '../index.html')).href;
 // Simulate the public origin and counter without generating real page views.
 async function checkPublicViews(browser) {
   const page = await browser.newPage({ reducedMotion: 'reduce', viewport: { width: 320, height: 740 } });
-  let requests = 0;
+  const requests = [];
+  let scenario = 'success';
+  let release;
+  const pending = new Promise(resolve => { release = resolve; });
   await page.route('https://example.org/**', route => {
     const name = new URL(route.request().url()).pathname.slice(1) || 'index.html';
     return route.fulfill({path: path.join(__dirname, '..', name)});
   });
-  await page.route('https://countapi.mileshilliard.com/**', route => {
-    requests++;
-    assert.ok(route.request().url().includes('/api/v1/hit/'));
+  await page.route('https://countapi.mileshilliard.com/**', async route => {
+    const action = new URL(route.request().url()).pathname.split('/')[3];
+    requests.push(action);
     assert.equal(route.request().headers().referer, undefined);
-    return route.fulfill({
-      headers: { 'Access-Control-Allow-Origin': '*' },
-      status: requests === 1 ? 200 : 503,
-      json: { value: '1234567' },
-    });
+    const headers = { 'Access-Control-Allow-Origin': '*' };
+    if (scenario === 'success') {
+      await pending;
+      return route.fulfill({ headers, json: { value: '1234567' } });
+    }
+    if (scenario === 'offline') return route.abort();
+    if (action === 'hit') return route.fulfill({ headers, status: 503 });
+    return route.fulfill({ headers, json: { value: 1234568 } });
   });
   await page.goto('https://example.org/#news');
-  await page.locator('.view-count').waitFor({state:'visible'});
-  assert.equal(await page.innerText('.view-count strong'), '1,234,567');
+  assert.equal(await page.isVisible('.view-count'), true);
+  assert.equal(await page.innerText('.view-count strong'), '…');
+  release();
+  await page.locator('.view-count strong', { hasText: '1,234,567' }).waitFor();
   assert.equal(await page.innerText('.view-label'), 'Page views');
   await page.click('nav a[href="#publications"]');
   await page.click('[data-filter=selected]');
-  assert.equal(requests, 1);
+  assert.deepEqual(requests, ['hit']);
   assert.equal(await page.evaluate(()=> document.body.scrollWidth), 320);
-  await page.reload({waitUntil:'networkidle'});
-  assert.equal(requests, 2);
-  assert.equal(await page.isVisible('.view-count'), false);
+  scenario = 'fallback';
+  await page.reload({ waitUntil: 'networkidle' });
+  assert.deepEqual(requests, ['hit', 'hit', 'get']);
+  assert.equal(await page.innerText('.view-count strong'), '1,234,568');
+  scenario = 'offline';
+  await page.reload({ waitUntil: 'networkidle' });
+  assert.deepEqual(requests.slice(3), ['hit', 'get']);
+  assert.equal(await page.isVisible('.view-count'), true);
+  assert.equal(await page.innerText('.view-count strong'), '—');
   await page.close();
 }
 

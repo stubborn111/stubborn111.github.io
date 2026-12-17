@@ -220,6 +220,29 @@ window.addEventListener('keydown', (event) => {
 });
 if (!location.hash || location.hash === '#cover') replay();
 
+async function requestViews(action) {
+  const key = '716299ac-f87c-4c13-8db2-fb6fa505b1a9';
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), action === 'hit' ? 12000 : 6000);
+  try {
+    const response = await fetch('https://countapi.mileshilliard.com/api/v1/' + action + '/' + key, {
+      credentials: 'omit',
+      referrerPolicy: 'no-referrer',
+      cache: 'no-store',
+      signal: controller.signal,
+    });
+    if (!response.ok) return null;
+    const { value } = await response.json();
+    if (typeof value !== 'number' && !(typeof value === 'string' && /^\d+$/.test(value))) return null;
+    const count = Number(value);
+    return Number.isSafeInteger(count) && count >= 0 ? count : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+
 // Count document loads, independently of the intro, navigation and work filters.
 async function showPageViews() {
   const counter = document.querySelector('.view-count');
@@ -227,42 +250,32 @@ async function showPageViews() {
   const preview = !/^https?:$/.test(location.protocol) || !host.includes('.') ||
     /\.(localhost|local|test|invalid)$/.test(host) ||
     /^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.|0\.)/.test(host);
+  const total = counter.querySelector('strong');
   let count;
-  try {
-    if (preview) {
+  if (preview) {
+    counter.querySelector('.view-label').textContent = 'Local views';
+    counter.title = 'Preview only. Counts page loads in this browser.';
+    try {
       const key = 'zs-local-page-views';
       count = Number(localStorage.getItem(key) || 0) + 1;
       if (!Number.isSafeInteger(count) || count < 1) count = 1;
       localStorage.setItem(key, String(count));
-      counter.querySelector('.view-label').textContent = 'Local views';
-      counter.title = 'Preview only. Counts page loads in this browser.';
-    } else {
-      // Public counter ID shared by deployments of this homepage.
-      const key = '716299ac-f87c-4c13-8db2-fb6fa505b1a9';
-      const controller = new AbortController();
-      const timeout = setTimeout(() => controller.abort(), 5000);
-      try {
-        const response = await fetch('https://countapi.mileshilliard.com/api/v1/hit/' + key, {
-          credentials: 'omit',
-          referrerPolicy: 'no-referrer',
-          cache: 'no-store',
-          signal: controller.signal,
-        });
-        if (!response.ok) return;
-        const { value } = await response.json();
-        if (!/^\d+$/.test(String(value))) return;
-        count = Number(value);
-        if (!Number.isSafeInteger(count) || count < 1) return;
-      } finally {
-        clearTimeout(timeout);
-      }
-      counter.title = 'Total page loads, including repeat visits. Powered by Count API.';
+    } catch {
+      counter.title = 'Local storage is unavailable.';
+      return;
     }
-    counter.querySelector('strong').textContent = count.toLocaleString('en-US');
-    counter.hidden = false;
-  } catch {
-    // Storage may be disabled or Count API unavailable. Never invent a total.
+  } else {
+    total.textContent = '…';
+    // A lost response may still have incremented the counter. Only retry with a read.
+    count = await requestViews('hit') ?? await requestViews('get');
+    if (count === null) {
+      total.textContent = '—';
+      counter.title = 'Page view count temporarily unavailable.';
+      return;
+    }
+    counter.title = 'Total page loads, including repeat visits. Powered by Count API.';
   }
+  total.textContent = count.toLocaleString('en-US');
 }
 if (document.prerendering) {
   document.addEventListener('prerenderingchange', showPageViews, { once: true });
