@@ -1,0 +1,69 @@
+<svg id="scene" viewBox="-280 0 560 560" role="img" aria-label="A brushstroke draws a throne for a dog in a bow tie.">
+<defs>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#e9b462"/><stop offset=".52" stop-color="#efca88"/><stop offset=".98" stop-color="#f9edcf"/></linearGradient>
+  <linearGradient id="coat" x1="0%" x2="90%" y2="40%"><stop stop-color="#fff9e7"/><stop offset=".65" stop-color="#fff6dc"/><stop offset="1" stop-color="#e7dfce"/></linearGradient>
+  <filter id="edge" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".07" numOctaves="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.1"/></filter>
+  <g id="star" stroke="none" fill="#c08a31"><path d="M0 -31 L4 -5 L0 -1 L-4 -5Z M0 31 L4 5 L0 1 L-4 5Z M-22 0 L-5 -3.8 L-1 0 L-5 3.8Z M22 0 L5 -3.8 L1 0 L5 3.8Z"/></g>
+</defs>
+<g stroke="none" data-fade="1.05">
+  <circle cy="215" r="182" fill="url(#sun)" opacity=".71" filter="url(#edge)"/>
+  <circle cy="215" r="193" stroke="#b98639" stroke-width=".85" opacity=".72"/>
+  <ellipse cy="512" rx="224" ry="7" fill="#8c6a41" opacity=".11"/>
+</g>
+<g id="drift" stroke="none"></g>
+<g id="clouds" stroke="#b99151" stroke-width="1.45" data-line="1.15,.84">
+<path d="M-690 292H-420C-389 292-392 270-411 270C-434 270-436 313-393 313H-235 M-532 282H-472C-453 281-454 264-439 260C-434 223-379 221-368 252C-343 243-326 259-328 275C-295 275-291 296-267 296H-204"/>
+<path d="M-487 300H-427 M-390 300C-359 300-362 267-379 262 M-375 286H-295 M-329 324H-198"/>
+<path d="M268 194H416C449 193 446 162 428 162C395 162 410 209 452 209H760 M317 185H351Q368 184 369 168Q373 148 392 148C394 119 449 110 459 147Q493 140 498 165Q513 164 521 181H597 M447 171Q465 199 495 196H681 M270 207H391 M354 220H575"/>
+</g>
+<g id="trail"></g>
+<g id="throne" stroke="var(--wood)" stroke-width="3.7" data-line=".86,.85">
+<g id="half">
+<path fill="#f7edd6" d="M0 82C-52 82-65 121-110 121Q-140 124-151 111Q-142 141-116 143L-132 369H0"/>
+<path d="M0 95C-44 94-65 130-103 131 M-123 141L-141 355 M-104 153L-111 258" stroke-width="1.6"/>
+<path d="M-130 172C-166 172-174 137-150 137C-134 137-135 158-148 155 M-138 178C-166 185-151 223-178 228Q-154 240-138 214" stroke-width="2.5"/>
+<path fill="#f4e7cb" d="M-116 231Q-161 247-168 304L-176 369H-156Q-157 270-116 249Z"/>
+<path fill="#edd7ac" d="M-187 333H-162L-163 390L-177 410L-178 471Q-184 488-195 484L-200 503Q-177 514-163 494L-150 402L-145 372L-152 318Z"/>
+<path d="M-168 349L-166 384 M-159 435L-169 486Q-175 498-189 497" stroke-width="1.8"/>
+<path fill="#faf0d9" d="M-118 282C-157 280-151 310-184 306C-216 302-220 343-190 347C-162 350-162 326-176 322Q-190 319-189 334Q-199 321-184 318C-157 315-137 309-118 301Z"/>
+<path d="M-181 351L-184 367L-178 373L-175 367Z" stroke-width="2"/>
+</g>
+<use href="#half" transform="scale(-1 1)"/>
+<path fill="#eddbb9" d="M-170 395L-137 358H137L170 395V418H-170Z"/>
+<path fill="#88412e" d="M-157 393Q-161 375-140 371H140Q159 375 157 393Z"/>
+<path fill="#f6e9cb" d="M-158 417Q-148 468-110 447L-93 439Q-62 439-42 455Q0 492 42 455Q62 439 93 439L110 447Q148 468 158 417Z"/>
+<path d="M-166 402H166 M-139 421Q-132 441-112 433Q-70 414-35 446Q0 474 35 446Q70 414 112 433Q132 441 139 421 M-20 432L0 445L20 432L0 424Z" stroke-width="1.7"/>
+<path d="M-165 477H165V489H-165Z" fill="#e4c99b"/>
+<path d="M-236 508H231 M-178 515H148" stroke-width="1.8"/>
+</g>
+<g id="dog" stroke="#322e28" stroke-width="3.55">
+<g data-line="1.3,.62">
+<path fill="url(#coat)" d="M-72 274Q-121 301-113 340L-122 334Q-127 358-110 370Q-125 386-99 392L-64 389Q0 401 64 389L98 392Q129 389 111 367Q129 345 120 327L112 336Q118 295 74 266Z"/>
+<path fill="url(#coat)" d="M-80 329Q-81 345-67 366C-90 370-94 401-72 405Q-21 417-21 394L-16 350 M78 328Q78 346 67 366C88 369 94 400 72 405Q21 417 21 394L17 350"/>
+<path d="M-69 405Q-73 396-67 391 M-51 406Q-55 397-49 392 M69 405Q73 396 67 391 M51 406Q55 397 49 392 M92 376L94 388 M-92 376L-94 388" stroke-width="2"/>
+</g>
+<g transform="rotate(5 0 220)">
+<g data-line="1.34,.87">
+<path fill="url(#coat)" d="M-79 160Q-99 169-123 149Q-98 142-68 125Q-12 91 44 116C78 130 99 151 125 157Q109 170 94 166L98 169L84 171C102 196 103 223 111 237L105 235L112 253L103 248L105 269L99 265Q90 288 53 300Q11 320-42 306Q-79 301-95 281L-94 285L-109 263L-111 266L-108 250L-115 253L-107 234Q-103 187-79 160Z"/>
+<path d="M-79 160L-71 148 M84 171L76 167 M-107 238L-102 226 M94 273L88 280" stroke-width="2"/>
+<path d="M-51 205C-69 218-72 251-68 263L-65 259Q-64 269-55 275L-51 270C-44 276-23 251-22 241C-12 255 2 265 10 264L10 260Q24 270 39 264L40 260L46 261C52 251 42 222 33 212" fill="#fff7e3" stroke-width="2.5"/>
+<path d="M-23 240Q-28 251-37 261C-45 295-5 299-5 261L-11 254Z" fill="#d96a50" stroke="#803f2f" stroke-width="2.3"/>
+<path d="M-21 255L-23 271" stroke="#983e2b" stroke-width="1.6"/>
+</g>
+<g data-fade="1.98" fill="#432f26" stroke="none">
+<path d="M-42 212C-45 198-12 198-9 204C2 218-35 232-42 212Z"/>
+<path d="M-38 208Q-34 203-22 205Q-34 207-38 208" fill="#bd9375"/>
+<path d="M-28 220L-25 237L-24 220"/>
+<path fill="#995135" d="M-55 186C-58 180-41 177-44 183Q-48 188-55 186 M3 182Q6 175 16 188Q3 187 3 182"/>
+<path stroke="#dc8265" stroke-width="2" d="M-80 209L-83 219 M-73 211L-75 218 M59 211L61 220 M67 213L69 222"/>
+</g>
+<g data-line="1.95,.52" stroke="#372c27" fill="#433530">
+<path d="M-83 293Q-15 322 79 289Q52 315-10 319Q-73 318-83 293Z"/>
+<path d="M-22 310C-60 291-68 295-65 337Q-66 352-23 331L-11 331C28 360 37 352 36 308Q35 290-10 311Z"/>
+<path d="M-53 311L-23 319L-52 328 M23 312L-9 320L18 332" fill="none" stroke="#776052" stroke-width="2"/>
+<rect x="-25" y="309" width="18" height="23" rx="6" fill="#674034" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g data-fade="2.31"><use href="#star" transform="translate(-183 214) scale(.81)"/><use href="#star" transform="translate(167 99)"/><use href="#star" transform="translate(190 124) scale(.38)"/></g>
+</svg>

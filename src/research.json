@@ -1,0 +1,354 @@
+{
+  "works": [
+    {
+      "id": "webvla",
+      "selected": false,
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "authors": "Feng Jiang*, YuAn Wang*, Yuntian Wang*, Yue Zhang, Shawn Xie, Yu Sun, Yifan Xie, Qian Li, Ruijun Zhang, Siyuan Ma, Xueyu Song, Yunpeng Mei, Yuanqi Yao, Jasper Lu, Zhenhao Shen, Haocheng Wang, Jinzhong Gu, Jiaqi Liang, Ruihai Wu",
+      "venue": "Preprint · 2026",
+      "links": {
+        "Project": "https://fffstrong.github.io/Web-VLA/",
+        "Paper": "https://arxiv.org/abs/2612.25745"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 759,
+        "source": "https://fffstrong.github.io/Web-VLA/assets/figures/teaser_overview.jpg"
+      },
+      "corresponding": [
+        "YuAn Wang",
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "spirit",
+      "selected": true,
+      "title": "Spirit v1.8: Improve the Curve Before Scaling the Data",
+      "authors": "Spirit AI team · Core contributor",
+      "venue": "Technical blog · 2026",
+      "summary": "Built data collection and curation pipelines and ran large-scale pretraining experiments.",
+      "links": {
+        "Project": "https://www.spirit-ai.com/en/research/spirit-v1-8",
+        "Code": "https://github.com/Spirit-AI-Tech/spirit-v1.8",
+        "Models": "https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 776,
+        "source": "https://www.spirit-ai.com/assets/research/spirit-v18/01-scaling.webp"
+      }
+    },
+    {
+      "id": "lingbot",
+      "selected": true,
+      "title": "VLA SFT in Practice: A Competition Report for the Robbyant Embodied AI Challenge",
+      "authors": "Zeming Yang*, Jiabao Lu*, Jiaqi Liang*, Zhenhao Shen*",
+      "venue": "LingBot Challenge · Project lead · 2026",
+      "award": "Second Prize · Observer Panel Special Award",
+      "links": {
+        "Project": "https://yzmyalier.github.io/Lingbot-Challenge-SST/",
+        "Code": "https://github.com/YzmYalier/Lingbot-Challenge-SST"
+      },
+      "teaser": {
+        "width": 1140,
+        "height": 624,
+        "source": "https://yzmyalier.github.io/Lingbot-Challenge-SST/#top"
+      },
+      "corresponding": [
+        "Zhenhao Shen"
+      ]
+    },
+    {
+      "id": "openwam",
+      "selected": false,
+      "title": "OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining",
+      "authors": "Yuran Wang*, Siqiao Huang*, Mingleyang Li*, Chenhao Zhang*, Jiaqi Liang*, Weiyang Jin, Yue Chen, Xuemin Chi, Donghao Zhou, Qize Yu, Yu-Kai Wang, Yuhan Rui, Shenzhe Yao, Zhen Yuan, Zhenhao Shen, Kefei Zhu, Zijie Zhu, Ning Gao, Xiaowei Chi, Guanqi He, Shanghang Zhang, Hao Dong, Lin Shao, Hang Zhao",
+      "venue": "ICLR 2027",
+      "summary": "Studied how model architecture, information flow and data affect world action model pretraining.",
+      "links": {
+        "Project": "https://openwam-official.github.io/",
+        "Paper": "https://arxiv.org/abs/2609.07398",
+        "Code": "https://github.com/OpenWAM-Official/OpenWAM",
+        "Data": "https://huggingface.co/OpenWAM"
+      },
+      "award": "Best Paper · CoRL 2026 Workshop",
+      "teaser": {
+        "width": 1350,
+        "height": 534,
+        "source": "https://openwam-official.github.io/figs/overview.png"
+      }
+    },
+    {
+      "id": "affordance",
+      "selected": false,
+      "title": "AffordanceWAM: Affordance-Aware Joint World–Action Modeling for Robot Manipulation",
+      "authors": "Jiadi You*, Qize Yu*, Yue Chen, Minghong Cai, Zhide Zhong, Yuran Wang, Bowen Ping, Jiaqi Liang, Zhenhao Shen, Haodong Yan, Yinchuan Li, Ruihai Wu, Xiaojuan Qi, Yingcong Chen",
+      "venue": "IROS 2026 Workshop",
+      "summary": "Connected future visual predictions with robot actions using object affordances.",
+      "links": {
+        "Project": "https://skywalker-yqz.github.io/AffordanceWAM/",
+        "Paper": "https://arxiv.org/abs/2609.22332",
+        "Code": "https://github.com/Skywalker-yqz/AffordanceWAM"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 727,
+        "source": "https://skywalker-yqz.github.io/AffordanceWAM/static/images/teaser-web.webp"
+      },
+      "corresponding": [
+        "Xiaojuan Qi",
+        "Yingcong Chen"
+      ]
+    },
+    {
+      "id": "ld4wam",
+      "selected": true,
+      "title": "LD4WAM: Learning Latent Dynamics from Human Videos for World Action Models",
+      "authors": "Zhenhao Shen*, Jiaqi Liang*, Jasper Lu*, Feng Jiang*, Yuran Wang, Chuanbo Wei, Jiayi Liu, Jianchun Yang, Qize Yu, Jiadi You, Ce Hao, Guanqi He, Chen Xie, Ruihai Wu",
+      "venue": "AAAI 2027",
+      "summary": "Learned a shared representation of motion from human and robot videos to guide robot actions.",
+      "links": {
+        "Project": "https://stubborn111.github.io/LD4WAM/",
+        "Paper": "https://arxiv.org/abs/2608.22403",
+        "Code": "https://github.com/stubborn111/LD4WAM"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 555,
+        "source": "https://stubborn111.github.io/LD4WAM/static/images/ld4wam-overview.png"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "vitaclab",
+      "selected": true,
+      "title": "ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation",
+      "authors": "Linjing You*, Zeming Yang*, Zhenhao Shen*, Shengqiang Xu*, Guanda Li, Wenxuan Li, Jiyu Guo, Jasper Lu, Kyle Xu, Shawn Xie, Junjie Zhu, Siyu Wu, Jian Liu, Changhao Zhang, Rongchong Li, Zeyi Li, Hengshuang Zhao, Ruihai Wu",
+      "venue": "RSS 2026 Workshop · Under review",
+      "summary": "Combined tactile simulation, benchmarking and policy learning for contact-rich manipulation.",
+      "links": {
+        "Project": "https://youlj109.github.io/ViTacLab/",
+        "Paper": "https://arxiv.org/abs/2611.32476",
+        "Code": "https://github.com/youlj109/ViTacLab"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 599,
+        "source": "https://youlj109.github.io/ViTacLab/media/paper/vitaclab-teaser.png"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "grounded",
+      "selected": false,
+      "title": "Grounded-Dreamer: Robot Learning from World Model Synthetic Data with Physical Grounding",
+      "authors": "Feng Jiang*, Shu Chen*, Yuanfei Wang*, Yuan Li, Zhenhao Shen, Jiaqi Liang, Yang Chen, Lei Wei, Chen Xie, Ruihai Wu",
+      "venue": "Preprint · 2026",
+      "links": {
+        "Project": "https://fffstrong.github.io/Grounded-Dreamer/",
+        "Paper": "https://fffstrong.github.io/Grounded-Dreamer/Grounded-Dreamer.pdf"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 710,
+        "source": "https://fffstrong.github.io/Grounded-Dreamer/teaser.webp"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "robowm",
+      "selected": false,
+      "title": "RoboWM-Bench: A Benchmark for Evaluating World Models in Robotic Manipulation",
+      "authors": "Feng Jiang*, Yang Chen*, Kyle Xu*, Yuchen Liu, Haifeng Wang, Zhenhao Shen, Jasper Lu, Shengze Huang, Yuanfei Wang, Chen Xie, Ruihai Wu",
+      "venue": "CVPR 2026 Workshop · Under review",
+      "summary": "Evaluated whether predicted manipulation sequences can be executed in a simulator.",
+      "links": {
+        "Project": "https://robowm-bench.github.io/RoboWM-Bench/",
+        "Paper": "https://arxiv.org/abs/2604.19092",
+        "Code": "https://github.com/fffstrong/RoboWM-Bench"
+      },
+      "award": "Best Paper · CVPR 2026 WMAS Workshop",
+      "teaser": {
+        "width": 1350,
+        "height": 756,
+        "source": "https://robowm-bench.github.io/RoboWM-Bench/static/images/teaser_overview.png"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "worldcomposer",
+      "selected": true,
+      "title": "WorldComposer: Generative High-Fidelity Simulation with Digital Cousins for Generalizable Robot Learning and Evaluation",
+      "authors": "Jasper Lu*, Zhenhao Shen*, Yuanfei Wang*, Shugao Liu, Shengqiang Xu, Shawn Xie, Jingkai Xu, Feng Jiang, Jade Yang, Chen Xie, Ruihai Wu",
+      "venue": "NeurIPS 2026",
+      "summary": "Generated interactive simulation environments from panoramic images for robot training and evaluation.",
+      "links": {
+        "Project": "https://stubborn111.github.io/WorldComposer/",
+        "Paper": "https://arxiv.org/abs/2604.15805v2",
+        "Code": "https://github.com/jaber628/WorldComposer"
+      },
+      "award": "Best Paper · ICRA 2026 Generative Digital Twins Workshop",
+      "teaser": {
+        "width": 1350,
+        "height": 866,
+        "source": "https://stubborn111.github.io/WorldComposer/static/images/teaser.jpg"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "hetero",
+      "selected": true,
+      "title": "HeteroGenManip: Generalizable Manipulation for Heterogeneous Object Interactions",
+      "authors": "Zhenhao Shen*, Zeming Yang*, Yue Chen, Yuran Wang, Shengqiang Xu, Mingleyang Li, Hao Dong, Ruihai Wu",
+      "venue": "Preprint · Under review",
+      "summary": "Separated contact point prediction from trajectory planning to handle objects across categories.",
+      "links": {
+        "Project": "https://yzmyalier.github.io/HeteroGenManip/",
+        "Paper": "https://arxiv.org/abs/2605.10201",
+        "Code": "https://github.com/YzmYalier/HeteroGenManip"
+      },
+      "teaser": {
+        "width": 1350,
+        "height": 641,
+        "source": "https://yzmyalier.github.io/HeteroGenManip/static/images/teaser-new.png"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    },
+    {
+      "id": "lehome",
+      "selected": false,
+      "title": "LeHome: A Simulation Environment for Deformable Object Manipulation in Household Scenarios",
+      "authors": "Zeyi Li, Yushi Yang, Shawn Xie, Kyle Xu, Tianxing Chen, Yuran Wang, Zhenhao Shen, Yan Shen, Yue Chen, Wenjun Li, Yukun Zheng, Chaorui Zhang, Siyi Lin, Fei Teng, Hongjun Yang, Ming Chen, Steve Xie, Ruihai Wu",
+      "venue": "ICRA 2026",
+      "summary": "Simulated household tasks involving clothing, food, liquids and other deformable objects.",
+      "links": {
+        "Project": "https://lehome-web.github.io/",
+        "Paper": "https://arxiv.org/abs/2604.22363",
+        "Code": "https://github.com/lehome-official/lehome",
+        "Data": "https://huggingface.co/datasets/lehome/lehome_release"
+      },
+      "award": "Best Poster · IROS 2025 ROMADO Workshop",
+      "teaser": {
+        "width": 1350,
+        "height": 677,
+        "source": "https://arxiv.org/pdf/2604.22363#page=1"
+      },
+      "corresponding": [
+        "Ruihai Wu"
+      ]
+    }
+  ],
+  "education": [
+    [
+      "Sep 2025 – Jun 2028 (expected)",
+      "Peking University",
+      "Master’s student in Intelligent Science and Technology",
+      [
+        "pku.png"
+      ]
+    ],
+    [
+      "Sep 2021 – Jun 2025",
+      "Southeast University",
+      "Bachelor’s degree in Software Engineering",
+      [
+        "seu.svg"
+      ]
+    ]
+  ],
+  "internships": [
+    [
+      "Dec 2026 – Present",
+      "AGIBOT",
+      "Research Intern · Embodied Foundation Models",
+      [
+        "agibot.png"
+      ]
+    ],
+    [
+      "Aug 2026 – Dec 2026",
+      "Spirit AI",
+      "Research Intern · Foundation Model Pretraining",
+      [
+        "spirit.png"
+      ],
+      {
+        "mentors": [
+          "Tong Zhang"
+        ],
+        "friends": [
+          "Yang Li",
+          "Minchi Ruan"
+        ]
+      }
+    ],
+    [
+      "Dec 2025 – Aug 2026",
+      "Lightwheel AI",
+      "Research Intern · World Action Models and Simulation",
+      [
+        "lightwheel.png"
+      ],
+      {
+        "mentors": [
+          "Ruihai Wu"
+        ],
+        "friends": [
+          "Jasper Lu",
+          "Feng Jiang",
+          "Jiaqi Liang",
+          "Shawn Xie",
+          "Shengqiang Xu",
+          "Yushi Yang"
+        ]
+      }
+    ],
+    [
+      "Apr 2025 – Dec 2025",
+      "PKU–AgiBot Lab",
+      "Research Intern · Robotic Manipulation",
+      [
+        "pku.png",
+        "agibot.png"
+      ],
+      {
+        "mentors": [
+          "Hao Dong",
+          "Ruihai Wu"
+        ],
+        "friends": [
+          "Zeming Yang",
+          "Yue Chen",
+          "Yuran Wang"
+        ]
+      }
+    ],
+    [
+      "Jul 2024 – Jan 2025",
+      "Meituan",
+      "Backend Engineering Intern",
+      [
+        "meituan.ico"
+      ]
+    ]
+  ],
+  "profiles": {
+    "Hao Dong": "https://zsdonghao.github.io/",
+    "Ruihai Wu": "https://warshallrho.github.io/",
+    "Tong Zhang": "https://tongzhangthu.github.io/",
+    "Yue Chen": "https://yuechen0614.github.io/",
+    "Yuran Wang": "https://wayrise.github.io/"
+  }
+}
