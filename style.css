@@ -714,11 +714,11 @@ h3 a:hover {
   line-height: 1.7;
 }
 .person { white-space: nowrap; }
-:is(.person, .timeline, .authors) a {
+:is(.person, .timeline) a {
   color: var(--hot);
   font-weight: 550;
 }
-:is(.person, .timeline, .authors) a:is(:hover, :focus-visible) {
+:is(.person, .timeline) a:is(:hover, :focus-visible) {
   text-decoration: underline;
   text-underline-offset: .2em;
 }
