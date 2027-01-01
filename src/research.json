@@ -1,6 +1,21 @@
 {
   "works": [
     {
+      "id": "robomixue",
+      "selected": true,
+      "title": "RoboMIXUE: A Simulated Tea Shop for Robots",
+      "authors": "Jiabao Lu*, Zhenhao Shen*, Shangbin Xie*, Jiaqi Liang*, Feng Jiang*",
+      "venue": "Open-source project · 2027",
+      "links": {
+        "Project": "https://robomixue-4b1d1e.robomixue-jasper.workers.dev/"
+      },
+      "teaser": {
+        "width": 960,
+        "height": 540,
+        "source": "https://robomixue-4b1d1e.robomixue-jasper.workers.dev/heroMilk.jpg"
+      }
+    },
+    {
       "id": "webvla",
       "selected": false,
       "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
@@ -349,6 +364,10 @@
     "Ruihai Wu": "https://warshallrho.github.io/",
     "Tong Zhang": "https://tongzhangthu.github.io/",
     "Yue Chen": "https://yuechen0614.github.io/",
-    "Yuran Wang": "https://wayrise.github.io/"
-  }
+    "Yuran Wang": "https://wayrise.github.io/",
+    "Jiaqi Liang": "https://screatorx.github.io/SCreatorX/"
+  },
+  "linkedAuthors": [
+    "Jiaqi Liang"
+  ]
 }

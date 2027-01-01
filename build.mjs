@@ -3,7 +3,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 process.chdir(fileURLToPath(new URL('.', import.meta.url)));
 const load = (name) => readFileSync('src/' + name, 'utf8');
-const { works, education, internships, profiles } = JSON.parse(load('research.json'));
+const { works, education, internships, profiles, linkedAuthors } = JSON.parse(load('research.json'));
 const theme =
   '<button class="theme icon" aria-label="Switch theme"><svg class="moon"><use href="#moon-icon"/></svg><svg class="sun"><use href="#sun-icon"/></svg></button>';
 const escape = (s) =>
@@ -24,7 +24,8 @@ function authorList({ id, authors, corresponding = [] }) {
   }
   return names.map(raw => {
     const name = raw.replace(/\*$/, '');
-    const label = name === 'Zhenhao Shen' ? '<strong>Zhenhao Shen</strong>' : escape(name);
+    const label = name === 'Zhenhao Shen' ? '<strong>Zhenhao Shen</strong>'
+      : linkedAuthors.includes(name) ? link(profiles[name], name) : escape(name);
     const marks = (raw.endsWith('*') ? '*' : '') + (corresponding.includes(name) ? '†' : '');
     return marks ? `<span class="byline-name">${label}<sup>${marks}</sup></span>` : label;
   }).join(', ');
